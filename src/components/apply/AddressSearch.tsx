@@ -60,7 +60,7 @@ export default function AddressSearch({
     const script = document.createElement("script");
     script.id = "daum-postcode-script";
     script.src =
-      "https://t1.daumcdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js";
+      "https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js";
     script.async = true;
     script.onload = () => setScriptLoaded(true);
     document.head.appendChild(script);
